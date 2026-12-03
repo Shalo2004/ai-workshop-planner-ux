@@ -1,0 +1,8 @@
+{
+  "name": "ai-workshop-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Goal-aware workshop planner with optional AI agenda generation",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}
